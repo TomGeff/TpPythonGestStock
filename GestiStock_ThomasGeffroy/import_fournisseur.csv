@@ -1,0 +1,12 @@
+reference;nom;categorie;prix;quantite;seuil_alerte
+CAF-001;Café moulu 250 g;Épicerie;4.90;30;10
+THE-002;Thé vert bio 100 g;Épicerie;6.50;20;5
+BIS-003;Biscuits au beurre;Épicerie;2.40;48;12
+SAV-004;Savon de Marseille;Hygiène;3.20;15;5
+DEN-005;Dentifrice menthe;Hygiène;2.95;24;8
+EPO-006;Éponges x3;Entretien;1.80;abc;10
+LES-007;Lessive 2 L;Entretien;9.90;12;4
+;Produit sans référence;Divers;1.00;5;1
+BOU-009;Bougie parfumée;Maison;12.50;6;2
+CAH-010;Cahier A5;Papeterie;deux euros;40;10
+STY-011;Stylo bille bleu;Papeterie;0.90;100;20

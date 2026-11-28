@@ -1,0 +1,170 @@
+[
+    {
+        "reference": "CAF-001",
+        "nom": "Café moulu 250 g",
+        "categorie": "Épicerie",
+        "prix": 4.9,
+        "quantite": 55,
+        "seuilAlerte": 10
+    },
+    {
+        "reference": "PAT-001",
+        "nom": "Pâtes spaghetti 500 g",
+        "categorie": "Épicerie",
+        "prix": 1.35,
+        "quantite": 60,
+        "seuilAlerte": 20
+    },
+    {
+        "reference": "RIZ-001",
+        "nom": "Riz basmati 1 kg",
+        "categorie": "Épicerie",
+        "prix": 2.8,
+        "quantite": 8,
+        "seuilAlerte": 15
+    },
+    {
+        "reference": "HUI-001",
+        "nom": "Huile d'olive 75 cl",
+        "categorie": "Épicerie",
+        "prix": 7.5,
+        "quantite": 18,
+        "seuilAlerte": 8
+    },
+    {
+        "reference": "LAI-001",
+        "nom": "Lait demi-écrémé 1 L",
+        "categorie": "Produits frais",
+        "prix": 1.05,
+        "quantite": 48,
+        "seuilAlerte": 24
+    },
+    {
+        "reference": "YAO-001",
+        "nom": "Yaourts nature x8",
+        "categorie": "Produits frais",
+        "prix": 2.2,
+        "quantite": 12,
+        "seuilAlerte": 10
+    },
+    {
+        "reference": "BEU-001",
+        "nom": "Beurre doux 250 g",
+        "categorie": "Produits frais",
+        "prix": 2.95,
+        "quantite": 45,
+        "seuilAlerte": 10
+    },
+    {
+        "reference": "EAU-001",
+        "nom": "Eau minérale 6 x 1,5 L",
+        "categorie": "Boissons",
+        "prix": 3.4,
+        "quantite": 30,
+        "seuilAlerte": 12
+    },
+    {
+        "reference": "JUS-001",
+        "nom": "Jus d'orange 1 L",
+        "categorie": "Boissons",
+        "prix": 2.6,
+        "quantite": 22,
+        "seuilAlerte": 10
+    },
+    {
+        "reference": "THE-001",
+        "nom": "Thé vert 25 sachets",
+        "categorie": "Boissons",
+        "prix": 3.15,
+        "quantite": 14,
+        "seuilAlerte": 6
+    },
+    {
+        "reference": "PQT-001",
+        "nom": "Papier toilette x12",
+        "categorie": "Hygiène",
+        "prix": 5.9,
+        "quantite": 20,
+        "seuilAlerte": 8
+    },
+    {
+        "reference": "SAV-001",
+        "nom": "Savon liquide 300 ml",
+        "categorie": "Hygiène",
+        "prix": 2.45,
+        "quantite": 3,
+        "seuilAlerte": 6
+    },
+    {
+        "reference": "DEN-001",
+        "nom": "Dentifrice 75 ml",
+        "categorie": "Hygiène",
+        "prix": 2.1,
+        "quantite": 16,
+        "seuilAlerte": 6
+    },
+    {
+        "reference": "LES-001",
+        "nom": "Lessive liquide 2 L",
+        "categorie": "Entretien",
+        "prix": 9.9,
+        "quantite": 10,
+        "seuilAlerte": 5
+    },
+    {
+        "reference": "EPO-001",
+        "nom": "Éponges x3",
+        "categorie": "Entretien",
+        "prix": 1.8,
+        "quantite": 0,
+        "seuilAlerte": 5
+    },
+    {
+        "reference": "THE-002",
+        "nom": "Thé vert bio 100 g",
+        "categorie": "Épicerie",
+        "prix": 6.5,
+        "quantite": 20,
+        "seuilAlerte": 5
+    },
+    {
+        "reference": "SAV-004",
+        "nom": "Savon de Marseille",
+        "categorie": "Hygiène",
+        "prix": 3.2,
+        "quantite": 15,
+        "seuilAlerte": 5
+    },
+    {
+        "reference": "DEN-005",
+        "nom": "Dentifrice menthe",
+        "categorie": "Hygiène",
+        "prix": 2.95,
+        "quantite": 24,
+        "seuilAlerte": 8
+    },
+    {
+        "reference": "LES-007",
+        "nom": "Lessive 2 L",
+        "categorie": "Entretien",
+        "prix": 9.9,
+        "quantite": 12,
+        "seuilAlerte": 4
+    },
+    {
+        "reference": "BOU-009",
+        "nom": "Bougie parfumée",
+        "categorie": "Maison",
+        "prix": 12.5,
+        "quantite": 6,
+        "seuilAlerte": 2
+    },
+    {
+        "reference": "STY-011",
+        "nom": "Stylo bille bleu",
+        "categorie": "Papeterie",
+        "prix": 0.9,
+        "quantite": 100,
+        "seuilAlerte": 20
+    }
+]

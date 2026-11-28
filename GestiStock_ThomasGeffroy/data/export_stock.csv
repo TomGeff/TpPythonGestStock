@@ -1,0 +1,22 @@
+reference;nom;categorie;prix;quantite;seuil_alerte
+CAF-001;Café moulu 250 g;Épicerie;4.9;55;10
+PAT-001;Pâtes spaghetti 500 g;Épicerie;1.35;60;20
+RIZ-001;Riz basmati 1 kg;Épicerie;2.8;8;15
+HUI-001;Huile d'olive 75 cl;Épicerie;7.5;18;8
+LAI-001;Lait demi-écrémé 1 L;Produits frais;1.05;48;24
+YAO-001;Yaourts nature x8;Produits frais;2.2;12;10
+BEU-001;Beurre doux 250 g;Produits frais;2.95;45;10
+EAU-001;Eau minérale 6 x 1,5 L;Boissons;3.4;30;12
+JUS-001;Jus d'orange 1 L;Boissons;2.6;22;10
+THE-001;Thé vert 25 sachets;Boissons;3.15;14;6
+PQT-001;Papier toilette x12;Hygiène;5.9;20;8
+SAV-001;Savon liquide 300 ml;Hygiène;2.45;3;6
+DEN-001;Dentifrice 75 ml;Hygiène;2.1;16;6
+LES-001;Lessive liquide 2 L;Entretien;9.9;10;5
+EPO-001;Éponges x3;Entretien;1.8;0;5
+THE-002;Thé vert bio 100 g;Épicerie;6.5;20;5
+SAV-004;Savon de Marseille;Hygiène;3.2;15;5
+DEN-005;Dentifrice menthe;Hygiène;2.95;24;8
+LES-007;Lessive 2 L;Entretien;9.9;12;4
+BOU-009;Bougie parfumée;Maison;12.5;6;2
+STY-011;Stylo bille bleu;Papeterie;0.9;100;20
